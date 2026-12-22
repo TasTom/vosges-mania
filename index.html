@@ -230,9 +230,9 @@
       const buildUrl = 'Build';
       const config = {
         arguments: [],
-        dataUrl: buildUrl + '/471a984d2f79582e95f1f832414df78f.data.unityweb',
+        dataUrl: buildUrl + '/96a1f9baafa59ff5cf29f294f31f995c.data.unityweb',
         frameworkUrl: buildUrl + '/d3ebbbff4c453c9d57b6fcdee73c6596.framework.js.unityweb',
-        codeUrl: buildUrl + '/527af0013d579c24ef6c91dd41e82481.wasm.unityweb',
+        codeUrl: buildUrl + '/9591929d738c78bd4a092d9d69cea690.wasm.unityweb',
         streamingAssetsUrl: 'StreamingAssets',
         fullscreenElementID: 'unity-fullscreen-container',
         companyName: "IUT Vosges",
@@ -246,7 +246,7 @@
       config.devicePixelRatio = mobile ? 1 : Math.min(2, Math.max(1.5, window.devicePixelRatio || 1));
 
       const script = document.createElement('script');
-      script.src = buildUrl + '/02f62fa760d3d0e0753d910d3abcfd0c.loader.js';
+      script.src = buildUrl + '/05d0333cd21bd3d0b748f937c41a877a.loader.js';
       script.onload = () => {
         createUnityInstance(canvas, config, (progress) => {
           const percent = Math.round(progress * 100);
